@@ -61,12 +61,12 @@ _No metrics available right now._
 
 <!-- BLOG-POST-LIST:START -->
 - [Archive - Nitesh&#x27;s Blogs](https://blog.thecodingant.in/archive)
+- [Prompt Caching Explained: Stop Paying the 5-Minute Cache Tax](https://blog.thecodingant.in/your-ai-chat-feature-pays-a-tax-every-time-a-user-grabs-coffee)
 - [AWS Lambda Web Functions: Run Express Without Rewrites](https://blog.thecodingant.in/aws-lambda-now-runs-your-express-app-unchanged-here-s-the-bug-that-comes-with-it)
 - [OpenAI Rebuilt Its Git Backend: Lessons for Node and MongoDB](https://blog.thecodingant.in/openai-s-commits-grew-almost-15x-git-was-fine-the-server-wasn-t)
 - [One Request Can Crash Your Express App: The Oct Fixes](https://blog.thecodingant.in/one-request-can-crash-your-express-app-the-body-parser-and-multer-dos-fixes-you-need-this-week)
 - [Cloudflare Saved 100TB of RAM: Consistent Hashing Lessons](https://blog.thecodingant.in/cloudflare-saved-100-tb-of-ram-with-high-school-statistics-here-s-the-lesson-for-your-node-backend)
 - [LiteLLM Supply Chain Attack: Lock Down Your MERN AI Gateway](https://blog.thecodingant.in/litellm-got-poisoned-again-your-ai-gateway-is-now-the-juiciest-box-in-your-stack)
-- [GCP London Outage: Make Your MERN App Survive a Zone Failure](https://blog.thecodingant.in/one-zone-lost-power-and-half-the-uk-went-down-building-mern-apps-that-survive-it)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
