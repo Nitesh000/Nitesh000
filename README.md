@@ -4,9 +4,13 @@
 <p align="center">
   <a href="https://reddit.com/user/Yuu_000"><img src="https://img.shields.io/badge/Reddit-%23FF4500.svg?style=for-the-badge&logo=Reddit&logoColor=white" /></a>
   <a href="https://x.com/nitesh_tudu040"><img src="https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white" /></a>
-  <a href="https://youtube.com/@niteshtudu6449"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" /></a>
+  <a href="https://youtube.com/@niteshtudu6449"><img src="https://img.shields.io/badge/YouTube-Nitesh%20Tudu-FF0000?style=for-the-badge&logo=YouTube&logoColor=white" /></a>
+  <a href="https://www.youtube.com/@thecodingant"><img src="https://img.shields.io/youtube/channel/subscribers/UCy__rqeUwFl1Xh0jWZecrfA?style=for-the-badge&logo=youtube&logoColor=white&color=FF0000&label=TheCodingAnt" /></a>
+</p>
+<p align="center">
+  <a href="https://leetcode.com/u/Nitesh_Tudu/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
   <a href="mailto:support@thecodingant.in"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://me.thecodingant.in"><img src="https://me.thecodingant.in/api/badge" /></a>
+  <a href="https://me.thecodingant.in"><img src="https://me.thecodingant.in/api/badge" height="28" /></a>
 </p>
 
 <p align="center">
@@ -40,6 +44,16 @@
   <img src="https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white" />
   <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white" />
+</p>
+
+<br>
+
+## 🧩 LeetCode Stats
+
+<p align="center">
+  <a href="https://leetcode.com/u/Nitesh_Tudu/">
+    <img src="https://leetcode-stats-six.vercel.app/?username=Nitesh_Tudu&theme=dark" alt="LeetCode Stats" />
+  </a>
 </p>
 
 <br>
