@@ -75,12 +75,12 @@ _No metrics available right now._
 
 <!-- BLOG-POST-LIST:START -->
 - [Archive - Nitesh&#x27;s Blogs](https://blog.thecodingant.in/archive)
+- [Python 3.16 ?? Operator: None-Coalescing vs JavaScript ??](https://blog.thecodingant.in/python-just-got-javascript-s-operator-here-s-what-s-different)
 - [npm 12 Blocks postinstall Scripts: MERN Migration Guide](https://blog.thecodingant.in/npm-12-blocks-postinstall-scripts-by-default-here-s-how-to-migrate-your-mern-app-without-breaking-ci)
 - [Prompt Caching Explained: Stop Paying the 5-Minute Cache Tax](https://blog.thecodingant.in/your-ai-chat-feature-pays-a-tax-every-time-a-user-grabs-coffee)
 - [AWS Lambda Web Functions: Run Express Without Rewrites](https://blog.thecodingant.in/aws-lambda-now-runs-your-express-app-unchanged-here-s-the-bug-that-comes-with-it)
 - [OpenAI Rebuilt Its Git Backend: Lessons for Node and MongoDB](https://blog.thecodingant.in/openai-s-commits-grew-almost-15x-git-was-fine-the-server-wasn-t)
 - [One Request Can Crash Your Express App: The Oct Fixes](https://blog.thecodingant.in/one-request-can-crash-your-express-app-the-body-parser-and-multer-dos-fixes-you-need-this-week)
-- [Cloudflare Saved 100TB of RAM: Consistent Hashing Lessons](https://blog.thecodingant.in/cloudflare-saved-100-tb-of-ram-with-high-school-statistics-here-s-the-lesson-for-your-node-backend)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
