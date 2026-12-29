@@ -75,12 +75,12 @@ _No metrics available right now._
 
 <!-- BLOG-POST-LIST:START -->
 - [Archive - Nitesh&#x27;s Blogs](https://blog.thecodingant.in/archive)
+- [Install and manage AI agent skills across ai tools](https://blog.thecodingant.in/i-built-a-tui-package-manager-for-ai-agent-skills-here-s-why)
 - [Fake Coding Interview Hacked 1Password: Vet Take-Home Repos](https://blog.thecodingant.in/a-fake-coding-interview-got-into-1password-s-production-in-21-minutes-vet-your-take-home-repo-first)
 - [Postgres Lock Queue: Why a Safe Migration Took Prod Down](https://blog.thecodingant.in/a-migration-that-changed-nothing-took-down-photoroom-s-postgres-here-s-the-lock-queue-trap)
 - [Python 3.16 ?? Operator: None-Coalescing vs JavaScript ??](https://blog.thecodingant.in/python-just-got-javascript-s-operator-here-s-what-s-different)
 - [npm 12 Blocks postinstall Scripts: MERN Migration Guide](https://blog.thecodingant.in/npm-12-blocks-postinstall-scripts-by-default-here-s-how-to-migrate-your-mern-app-without-breaking-ci)
 - [Prompt Caching Explained: Stop Paying the 5-Minute Cache Tax](https://blog.thecodingant.in/your-ai-chat-feature-pays-a-tax-every-time-a-user-grabs-coffee)
-- [AWS Lambda Web Functions: Run Express Without Rewrites](https://blog.thecodingant.in/aws-lambda-now-runs-your-express-app-unchanged-here-s-the-bug-that-comes-with-it)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
